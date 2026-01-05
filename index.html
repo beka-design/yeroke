@@ -1,0 +1,2386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeroke Cafe and Restaurant | Ziway, Ethiopia</title>
+    <meta name="description"
+        content="Authentic Ethiopian cuisine in Ziway. Enjoy traditional foods, coffee culture, and warm hospitality with dine-in, drive-through, and delivery services.">
+    <meta name="keywords"
+        content="Ethiopian restaurant, Ziway cafe, traditional food, coffee, Ethiopian cuisine, Ziway Ethiopia, Yeroke">
+    <meta name="author" content="Yeroke Cafe and Restaurant">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/x-icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍽️</text></svg>">
+</head>
+
+<body>
+    <!-- Language Data Container (hidden) -->
+    <div id="translation-data" style="display: none;"></div>
+
+    <!-- Currency Data Container (hidden) -->
+    <div id="currency-data" style="display: none;"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1 class="logo" id="logo-text">Yeroke</h1>
+                <span class="logo-subtitle" id="logo-subtitle">Cafe & Restaurant</span>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-translate="nav_home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-translate="nav_about">About</a></li>
+                <li><a href="#services" class="nav-link" data-translate="nav_services">Services</a></li>
+                <li><a href="#menu" class="nav-link" data-translate="nav_menu">Menu</a></li>
+                <li><a href="#reviews" class="nav-link" data-translate="nav_reviews">Reviews</a></li>
+                <li><a href="#contact" class="nav-link" data-translate="nav_contact">Contact</a></li>
+
+                <li class="nav-actions">
+                    <div class="language-selector">
+                        <select id="languageSelect" aria-label="Select language">
+                            <option value="en">🇬🇧 English</option>
+                            <option value="om">Afaan Oromo</option>
+                            <option value="am">🇪🇹 Amharic</option>
+                            <option value="it">🇮🇹 Italian</option>
+                            <option value="fr">🇫🇷 French</option>
+                            <option value="de">🇩🇪 German</option>
+                            <option value="zh">🇨🇳 Chinese</option>
+                        </select>
+                    </div>
+
+                    <div class="currency-selector">
+                        <select id="currencySelect" aria-label="Select currency">
+                            <option value="ETB">🇪🇹 ETB</option>
+                            <option value="USD">🇺🇸 USD</option>
+                            <option value="EUR">🇪🇺 EUR</option>
+                            <option value="GBP">🇬🇧 GBP</option>
+                            <option value="CNY">🇨🇳 CNY</option>
+                            <option value="SAR">🇸🇦 SAR</option>
+                            <option value="AED">🇦🇪 AED</option>
+                        </select>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <!-- Hero images with opacity fade effect -->
+            <div class="hero-slide active"
+                style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1559925393-8be0ec4767c8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+            </div>
+            <div class="hero-slide"
+                style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1467003909585-2f8a72700288?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80');">
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="container">
+                <h2 class="hero-title" id="hero-title">Yeroke Cafe and Restaurant</h2>
+                <p class="hero-tagline" id="hero-tagline">Authentic Taste · Local Warmth · Shared Moments</p>
+
+                <div class="hero-status">
+                    <span class="status-indicator open" id="status-indicator">
+                        <i class="fas fa-circle"></i> Open · Closes 11:30 PM
+                    </span>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary" data-translate="btn_view_menu">View Menu</a>
+                    <a href="#contact" class="btn btn-secondary" data-translate="btn_visit_us">Visit Us</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-slider-controls">
+            <button class="slider-prev" id="prevSlide" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-next" id="nextSlide" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="about_title">About Yeroke</h2>
+                <p class="section-subtitle" data-translate="about_subtitle">Experience the heart of Ethiopian
+                    hospitality</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-translate="about_desc1">Yeroke Cafe and Restaurant brings you the authentic flavors of
+                        Ethiopia in the heart of Ziway. We specialize in traditional Ethiopian foods, freshly brewed
+                        coffee, and warm hospitality that makes every guest feel at home.</p>
+
+                    <p data-translate="about_desc2">Our restaurant celebrates Ethiopia's rich coffee culture, serving
+                        traditional coffee ceremonies alongside modern espresso drinks. Whether you're a tourist
+                        exploring Ziway or a local resident, we offer a clean, spacious environment perfect for enjoying
+                        a meal or relaxing with coffee.</p>
+
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4 data-translate="feature_food">Traditional Ethiopian Foods</h4>
+                                <p data-translate="feature_food_desc">Authentic recipes passed down through generations
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-coffee"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4 data-translate="feature_coffee">Coffee & Breakfast Culture</h4>
+                                <p data-translate="feature_coffee_desc">Experience traditional Ethiopian coffee
+                                    ceremonies</p>
+                            </div>
+                        </div>
+
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="feature-text">
+                                <h4 data-translate="feature_tourist">Tourist-Friendly Service</h4>
+                                <p data-translate="feature_tourist_desc">Multi-language menus and helpful staff for
+                                    travelers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="rating-card">
+                        <div class="rating-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-value">3.9</span>
+                        </div>
+                        <p class="rating-text" data-translate="rating_text">Based on 26 reviews</p>
+                    </div>
+
+                    <div class="location-card">
+                        <h4><i class="fas fa-map-marker-alt"></i> <span data-translate="location_title">Location</span>
+                        </h4>
+                        <p data-translate="location_text">Ziway, Ethiopia<br>Near Lake Ziway<br>Easy to find,
+                            tourist-friendly area</p>
+                    </div>
+
+                    <div class="hours-card">
+                        <h4><i class="fas fa-clock"></i> <span data-translate="hours_title">Opening Hours</span></h4>
+                        <p data-translate="hours_text">Open daily<br>Closes at 11:30 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="services_title">Our Services</h2>
+                <p class="section-subtitle" data-translate="services_subtitle">Multiple ways to enjoy our food</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 data-translate="service_dinein">Dine-in</h3>
+                    <p data-translate="service_dinein_desc">Enjoy our cozy atmosphere with full table service in a
+                        clean, spacious restaurant.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 data-translate="service_drivethru">Drive-through</h3>
+                    <p data-translate="service_drivethru_desc">Quick and convenient service for meals on the go without
+                        leaving your car.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3 data-translate="service_delivery">Delivery</h3>
+                    <p data-translate="service_delivery_desc">Fresh meals delivered to your home, hotel, or workplace in
+                        the Ziway area.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="menu_title">Our Menu</h2>
+                <p class="section-subtitle" data-translate="menu_subtitle">Traditional Ethiopian cuisine & more</p>
+                <div class="currency-notice" data-translate="currency_notice">
+                    Prices shown in <span id="current-currency">ETB</span>. Use selector to change currency.
+                </div>
+            </div>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="traditional"
+                    data-translate="cat_traditional">Traditional Ethiopian</button>
+                <button class="category-btn" data-category="fish" data-translate="cat_fish">Fish & Lake Foods</button>
+                <button class="category-btn" data-category="breakfast" data-translate="cat_breakfast">Breakfast</button>
+                <button class="category-btn" data-category="coffee" data-translate="cat_coffee">Cafe & Coffee</button>
+                <button class="category-btn" data-category="grills" data-translate="cat_grills">Tibs & Grills</button>
+                <button class="category-btn" data-category="vegetarian"
+                    data-translate="cat_vegetarian">Vegetarian</button>
+            </div>
+
+            <div class="menu-items-container">
+                <!-- Traditional Ethiopian Category -->
+                <div class="menu-category active" id="category-traditional">
+                    <!-- Tibs (Beef) -->
+                    <div class="menu-item" data-item="tibs">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_tibs">Tibs (Beef)</h3>
+                            <p class="item-desc" data-translate="item_tibs_desc">Sautéed beef with onions, peppers, and
+                                Ethiopian spices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="350">350</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-tibs">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Tibs (Beef)" data-translate-alt="alt_tibs">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_tibs_title">Tibs - Ethiopian Sautéed Beef</h4>
+                                <p data-translate="details_tibs_desc">A classic Ethiopian dish featuring tender beef
+                                    cubes sautéed with onions, green peppers, rosemary, and traditional spices. Served
+                                    sizzling hot on a clay plate (metad) with injera on the side. Perfectly balanced
+                                    with just the right amount of heat from berbere spice.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_meat">Meat</span>
+                                    <span class="tag" data-translate="tag_traditional">Traditional</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kitfo -->
+                    <div class="menu-item" data-item="kitfo">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_kitfo">Kitfo</h3>
+                            <p class="item-desc" data-translate="item_kitfo_desc">Minced beef seasoned with mitmita and
+                                served with ayib</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="320">320</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-kitfo">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Kitfo" data-translate-alt="alt_kitfo">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_kitfo_title">Kitfo - Ethiopian Minced Beef</h4>
+                                <p data-translate="details_kitfo_desc">A delicacy of finely minced lean beef, seasoned
+                                    with mitmita (a spicy chili powder blend) and niter kibbeh (spiced clarified
+                                    butter). Traditionally served raw (tere) or lightly cooked (leb leb), accompanied by
+                                    ayib (Ethiopian cottage cheese) and gomen (collard greens).</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_raw_option">Raw Option</span>
+                                    <span class="tag" data-translate="tag_special">Specialty</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tegabino Shiro -->
+                    <div class="menu-item" data-item="shiro">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_shiro">Tegabino Shiro</h3>
+                            <p class="item-desc" data-translate="item_shiro_desc">Chickpea stew cooked with berbere and
+                                spices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="180">180</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-shiro">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Tegabino Shiro" data-translate-alt="alt_shiro">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_shiro_title">Tegabino Shiro - Chickpea Stew</h4>
+                                <p data-translate="details_shiro_desc">A thick, flavorful stew made from finely ground
+                                    chickpea flour, berbere spice, garlic, and onions. Slow-cooked to perfection and
+                                    served in a traditional clay pot. Often enjoyed during fasting periods and loved by
+                                    vegetarians and meat-eaters alike.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_traditional">Traditional</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Doro Wat -->
+                    <div class="menu-item" data-item="doro">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_doro">Doro Wat</h3>
+                            <p class="item-desc" data-translate="item_doro_desc">Spicy chicken stew with boiled eggs,
+                                served with injera</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="280">280</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-doro">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Doro Wat" data-translate-alt="alt_doro">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_doro_title">Doro Wat - Spicy Chicken Stew</h4>
+                                <p data-translate="details_doro_desc">Considered Ethiopia's national dish, Doro Wat is a
+                                    rich, spicy chicken stew slow-cooked with berbere spice, onions, garlic, and ginger.
+                                    Hard-boiled eggs are added to absorb the flavorful sauce. Traditionally served with
+                                    injera for special occasions and holidays.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_signature">Signature Dish</span>
+                                    <span class="tag" data-translate="tag_festive">Festive</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Beyaynetu -->
+                    <div class="menu-item" data-item="beyaynetu">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_beyaynetu">Beyaynetu (Combo Platter)</h3>
+                            <p class="item-desc" data-translate="item_beyaynetu_desc">Assortment of vegetarian stews
+                                served on injera</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="250">250</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-beyaynetu">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Beyaynetu" data-translate-alt="alt_beyaynetu">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_beyaynetu_title">Beyaynetu - Ethiopian Veggie Platter</h4>
+                                <p data-translate="details_beyaynetu_desc">A colorful platter featuring an assortment of
+                                    vegetarian stews and salads arranged on a large piece of injera. Typically includes
+                                    lentils, chickpeas, split peas, potatoes, cabbage, and greens. Perfect for sharing
+                                    and experiencing multiple flavors in one meal.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_share">Share Plate</span>
+                                    <span class="tag" data-translate="tag_traditional">Traditional</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gored Gored -->
+                    <div class="menu-item" data-item="gored_gored">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_gored_gored">Gored Gored</h3>
+                            <p class="item-desc" data-translate="item_gored_gored_desc">Cubed raw beef seasoned with
+                                mitmita and spices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="340">340</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-gored_gored">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Gored Gored" data-translate-alt="alt_gored_gored">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_gored_gored_title">Gored Gored - Ethiopian Raw Beef</h4>
+                                <p data-translate="details_gored_gored_desc">A traditional dish of cubed lean beef
+                                    served raw and seasoned with mitmita (chili powder), awaze (spicy paste), and niter
+                                    kibbeh. The beef is extremely fresh and high-quality, cut into bite-sized pieces.
+                                    Served with injera and sometimes cottage cheese.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_raw">Raw</span>
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_traditional">Traditional</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fish & Lake Foods Category -->
+                <div class="menu-category" id="category-fish">
+                    <!-- Fish Gulash -->
+                    <div class="menu-item" data-item="fish_gulash">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_fish_gulash">Fish Gulash</h3>
+                            <p class="item-desc" data-translate="item_fish_gulash_desc">Fresh fish from Lake Ziway in
+                                rich tomato stew</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="300">300</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-fish_gulash">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Fish Gulash" data-translate-alt="alt_fish_gulash">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_fish_gulash_title">Fish Gulash - Lake Ziway Special</h4>
+                                <p data-translate="details_fish_gulash_desc">Fresh tilapia or catfish from Lake Ziway
+                                    cooked in a rich tomato-based stew with onions, garlic, and traditional spices. The
+                                    fish is tender and flaky, absorbing all the flavors of the aromatic broth. Served
+                                    with injera or rice.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_local">Local Specialty</span>
+                                    <span class="tag" data-translate="tag_fresh">Fresh</span>
+                                    <span class="tag" data-translate="tag_lake">Lake Food</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fish Fillet -->
+                    <div class="menu-item" data-item="fish_fillet">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_fish_fillet">Fish Fillet</h3>
+                            <p class="item-desc" data-translate="item_fish_fillet_desc">Grilled fish fillet with lemon
+                                and herbs</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="320">320</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-fish_fillet">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Fish Fillet" data-translate-alt="alt_fish_fillet">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_fish_fillet_title">Grilled Fish Fillet</h4>
+                                <p data-translate="details_fish_fillet_desc">Fresh fillets of Nile perch or tilapia from
+                                    Lake Ziway, marinated with lemon, garlic, rosemary, and olive oil, then perfectly
+                                    grilled. Served with steamed vegetables and your choice of rice, fries, or injera. A
+                                    healthier option that doesn't compromise on flavor.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_grilled">Grilled</span>
+                                    <span class="tag" data-translate="tag_healthy">Healthy</span>
+                                    <span class="tag" data-translate="tag_fresh">Fresh</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fish Tibs -->
+                    <div class="menu-item" data-item="fish_tibs">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_fish_tibs">Fish Tibs</h3>
+                            <p class="item-desc" data-translate="item_fish_tibs_desc">Sautéed fish with onions, peppers,
+                                and spices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="310">310</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-fish_tibs">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Fish Tibs" data-translate-alt="alt_fish_tibs">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_fish_tibs_title">Fish Tibs - Sautéed Lake Fish</h4>
+                                <p data-translate="details_fish_tibs_desc">Fresh fish from Lake Ziway sautéed with
+                                    onions, green peppers, tomatoes, and traditional Ethiopian spices. Cooked quickly
+                                    over high heat to preserve the fish's natural flavors while infusing it with
+                                    aromatic spices. Served sizzling hot with injera or rice.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_local">Local</span>
+                                    <span class="tag" data-translate="tag_fresh">Fresh</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fried Fish -->
+                    <div class="menu-item" data-item="fried_fish">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_fried_fish">Fried Whole Fish</h3>
+                            <p class="item-desc" data-translate="item_fried_fish_desc">Crispy fried whole fish with side
+                                sauces</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="330">330</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-fried_fish">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Fried Whole Fish" data-translate-alt="alt_fried_fish">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_fried_fish_title">Fried Whole Fish - Lake Ziway Style</h4>
+                                <p data-translate="details_fried_fish_desc">Whole tilapia or catfish from Lake Ziway,
+                                    seasoned with spices and deep-fried until golden and crispy. The skin becomes
+                                    deliciously crunchy while the flesh remains moist and flaky. Served with lemon
+                                    wedges, tomato sauce, and your choice of sides. A popular local preparation.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_crispy">Crispy</span>
+                                    <span class="tag" data-translate="tag_whole">Whole Fish</span>
+                                    <span class="tag" data-translate="tag_local">Local Style</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fish Soup -->
+                    <div class="menu-item" data-item="fish_soup">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_fish_soup">Fish Soup (Asa Shorba)</h3>
+                            <p class="item-desc" data-translate="item_fish_soup_desc">Hearty fish soup with vegetables
+                                and spices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="180">180</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-fish_soup">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Fish Soup" data-translate-alt="alt_fish_soup">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_fish_soup_title">Fish Soup - Asa Shorba</h4>
+                                <p data-translate="details_fish_soup_desc">A comforting and nourishing soup made with
+                                    fresh fish from Lake Ziway, potatoes, carrots, onions, and traditional spices.
+                                    Slow-simmered to develop deep flavors, this soup is perfect for cooler days or when
+                                    you need something light yet satisfying. Served with bread or injera.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_soup">Soup</span>
+                                    <span class="tag" data-translate="tag_comfort">Comfort Food</span>
+                                    <span class="tag" data-translate="tag_light">Light</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakfast Category (EXPANDED) -->
+                <div class="menu-category" id="category-breakfast">
+                    <!-- Chechebsa -->
+                    <div class="menu-item" data-item="chechebsa">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_chechebsa">Chechebsa / Chachabsa</h3>
+                            <p class="item-desc" data-translate="item_chechebsa_desc">Spiced fried bread with berbere
+                                and honey</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="120">120</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-chechebsa">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Chechebsa" data-translate-alt="alt_chechebsa">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_chechebsa_title">Chechebsa - Ethiopian Breakfast</h4>
+                                <p data-translate="details_chechebsa_desc">A popular breakfast dish made from torn
+                                    pieces of injera or kitta (unleavened bread) fried with berbere spice and niter
+                                    kibbeh, then drizzled with honey. Often served with yogurt or tea. The perfect
+                                    balance of spicy and sweet to start your day.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_breakfast">Breakfast</span>
+                                    <span class="tag" data-translate="tag_sweet_spicy">Sweet & Spicy</span>
+                                    <span class="tag" data-translate="tag_traditional">Traditional</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Foul -->
+                    <div class="menu-item" data-item="foul">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_foul">Foul</h3>
+                            <p class="item-desc" data-translate="item_foul_desc">Fava bean stew served with bread</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="90">90</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-foul">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Foul" data-translate-alt="alt_foul">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_foul_title">Foul - Fava Bean Breakfast</h4>
+                                <p data-translate="details_foul_desc">A hearty breakfast stew made from fava beans
+                                    cooked with tomatoes, onions, and spices until creamy and flavorful. Typically
+                                    served with olive oil, chopped tomatoes, onions, and sometimes chili on top. Eaten
+                                    with bread for dipping. A protein-rich start to the day.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_breakfast">Breakfast</span>
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_protein">High Protein</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scrambled Eggs -->
+                    <div class="menu-item" data-item="scrambled">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_scrambled">Scrambled Eggs with Tomato</h3>
+                            <p class="item-desc" data-translate="item_scrambled_desc">Eggs scrambled with fresh tomatoes
+                                and onions</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="110">110</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-scrambled">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Scrambled Eggs" data-translate-alt="alt_scrambled">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_scrambled_title">Scrambled Eggs with Tomato</h4>
+                                <p data-translate="details_scrambled_desc">Fresh eggs scrambled with diced tomatoes,
+                                    onions, green peppers, and a touch of traditional spices. Lightly cooked to keep the
+                                    eggs fluffy and moist. Often served with bread or injera. A simple yet satisfying
+                                    breakfast option that can be customized with cheese or additional vegetables.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_breakfast">Breakfast</span>
+                                    <span class="tag" data-translate="tag_eggs">Eggs</span>
+                                    <span class="tag" data-translate="tag_light">Light</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Genfo -->
+                    <div class="menu-item" data-item="genfo">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_genfo">Genfo (Porridge)</h3>
+                            <p class="item-desc" data-translate="item_genfo_desc">Traditional barley flour porridge with
+                                butter</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="85">85</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-genfo">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Genfo Porridge" data-translate-alt="alt_genfo">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_genfo_title">Genfo - Ethiopian Porridge</h4>
+                                <p data-translate="details_genfo_desc">A thick, hearty porridge made from roasted barley
+                                    flour, cooked with water and served with a well of spiced butter (niter kibbeh) in
+                                    the center. Sometimes topped with berbere or yogurt. A traditional breakfast that
+                                    provides sustained energy throughout the morning. Often eaten with a spoon or by
+                                    hand.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_breakfast">Breakfast</span>
+                                    <span class="tag" data-translate="tag_porridge">Porridge</span>
+                                    <span class="tag" data-translate="tag_traditional">Traditional</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- French Toast -->
+                    <div class="menu-item" data-item="french_toast">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_french_toast">French Toast</h3>
+                            <p class="item-desc" data-translate="item_french_toast_desc">Bread dipped in egg batter,
+                                fried and served with honey</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="130">130</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-french_toast">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="French Toast" data-translate-alt="alt_french_toast">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_french_toast_title">French Toast - Sweet Breakfast</h4>
+                                <p data-translate="details_french_toast_desc">Thick slices of bread soaked in a mixture
+                                    of eggs, milk, and cinnamon, then fried until golden brown. Served with local honey,
+                                    powdered sugar, and fresh fruit. A sweet alternative to traditional Ethiopian
+                                    breakfasts, perfect for those with a sweet tooth or children.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_breakfast">Breakfast</span>
+                                    <span class="tag" data-translate="tag_sweet">Sweet</span>
+                                    <span class="tag" data-translate="tag_kid_friendly">Kid Friendly</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Breakfast Platter -->
+                    <div class="menu-item" data-item="breakfast_platter">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_breakfast_platter">Breakfast Platter</h3>
+                            <p class="item-desc" data-translate="item_breakfast_platter_desc">Eggs, sausage, beans,
+                                tomato, mushrooms, toast</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="220">220</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-breakfast_platter">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Breakfast Platter" data-translate-alt="alt_breakfast_platter">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_breakfast_platter_title">Full Breakfast Platter</h4>
+                                <p data-translate="details_breakfast_platter_desc">A hearty international-style
+                                    breakfast featuring two eggs cooked to your preference, sausage, baked beans,
+                                    grilled tomatoes, sautéed mushrooms, hash browns, and toast. Perfect for tourists
+                                    wanting a familiar breakfast or those with a big appetite to start the day.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_breakfast">Breakfast</span>
+                                    <span class="tag" data-translate="tag_hearty">Hearty</span>
+                                    <span class="tag" data-translate="tag_international">International</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pancakes -->
+                    <div class="menu-item" data-item="pancakes">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_pancakes">Pancakes</h3>
+                            <p class="item-desc" data-translate="item_pancakes_desc">Fluffy pancakes with maple syrup
+                                and butter</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="140">140</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-pancakes">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Pancakes" data-translate-alt="alt_pancakes">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_pancakes_title">Fluffy Pancakes</h4>
+                                <p data-translate="details_pancakes_desc">Light and fluffy homemade pancakes made from
+                                    scratch. Served in a stack of three with butter and maple syrup. Optional toppings
+                                    include fresh fruits, whipped cream, chocolate chips, or nuts. A classic breakfast
+                                    favorite that appeals to all ages.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_breakfast">Breakfast</span>
+                                    <span class="tag" data-translate="tag_sweet">Sweet</span>
+                                    <span class="tag" data-translate="tag_kid_friendly">Kid Friendly</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cafe & Coffee Category (EXPANDED) -->
+                <div class="menu-category" id="category-coffee">
+                    <!-- Traditional Coffee -->
+                    <div class="menu-item" data-item="traditional_coffee">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_traditional_coffee">Traditional Coffee (Buna)
+                            </h3>
+                            <p class="item-desc" data-translate="item_traditional_coffee_desc">Authentic Ethiopian
+                                coffee ceremony style</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="60">60</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-traditional_coffee">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Traditional Coffee" data-translate-alt="alt_traditional_coffee">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_traditional_coffee_title">Traditional Ethiopian Coffee</h4>
+                                <p data-translate="details_traditional_coffee_desc">Experience the authentic Ethiopian
+                                    coffee ceremony. Fresh coffee beans are roasted right before brewing, filling the
+                                    air with aromatic smoke. The coffee is brewed in a traditional clay pot (jebena) and
+                                    served in small cups. Accompanied by burning incense and sometimes popcorn or bread.
+                                </p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_coffee">Coffee</span>
+                                    <span class="tag" data-translate="tag_traditional">Traditional</span>
+                                    <span class="tag" data-translate="tag_experience">Experience</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Espresso -->
+                    <div class="menu-item" data-item="espresso">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_espresso">Espresso</h3>
+                            <p class="item-desc" data-translate="item_espresso_desc">Strong concentrated coffee shot</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="50">50</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-espresso">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1510707577719-ae7c9b788690?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Espresso" data-translate-alt="alt_espresso">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_espresso_title">Espresso</h4>
+                                <p data-translate="details_espresso_desc">A concentrated coffee beverage brewed by
+                                    forcing hot water under pressure through finely-ground coffee beans. Served in a
+                                    small cup, this strong coffee has a rich flavor and creamy crema on top. Perfect for
+                                    coffee purists or as a base for other coffee drinks.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_coffee">Coffee</span>
+                                    <span class="tag" data-translate="tag_strong">Strong</span>
+                                    <span class="tag" data-translate="tag_classic">Classic</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Macchiato -->
+                    <div class="menu-item" data-item="macchiato">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_macchiato">Macchiato</h3>
+                            <p class="item-desc" data-translate="item_macchiato_desc">Espresso with a small amount of
+                                steamed milk</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="65">65</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-macchiato">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Macchiato" data-translate-alt="alt_macchiato">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_macchiato_title">Macchiato</h4>
+                                <p data-translate="details_macchiato_desc">An espresso-based drink with a small amount
+                                    of steamed milk, creating a perfect balance between strong coffee and creamy
+                                    texture. The name means 'stained' or 'spotted' in Italian, referring to the espresso
+                                    being 'stained' with milk. Less milk than a cappuccino or latte.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_coffee">Coffee</span>
+                                    <span class="tag" data-translate="tag_creamy">Creamy</span>
+                                    <span class="tag" data-translate="tag_popular">Popular</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cappuccino -->
+                    <div class="menu-item" data-item="cappuccino">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_cappuccino">Cappuccino</h3>
+                            <p class="item-desc" data-translate="item_cappuccino_desc">Espresso with steamed milk and
+                                foam</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="80">80</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-cappuccino">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Cappuccino" data-translate-alt="alt_cappuccino">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_cappuccino_title">Cappuccino</h4>
+                                <p data-translate="details_cappuccino_desc">Equal parts espresso, steamed milk, and milk
+                                    foam. The foam creates a creamy texture while allowing the coffee flavor to shine
+                                    through. Often topped with a sprinkle of cocoa or cinnamon. A classic Italian coffee
+                                    drink that's popular worldwide for its perfect balance.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_coffee">Coffee</span>
+                                    <span class="tag" data-translate="tag_foamy">Foamy</span>
+                                    <span class="tag" data-translate="tag_classic">Classic</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Latte -->
+                    <div class="menu-item" data-item="latte">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_latte">Latte</h3>
+                            <p class="item-desc" data-translate="item_latte_desc">Espresso with lots of steamed milk</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="85">85</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-latte">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1569760142069-bc6838de16c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Latte" data-translate-alt="alt_latte">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_latte_title">Latte</h4>
+                                <p data-translate="details_latte_desc">A milk-forward coffee drink made with espresso
+                                    and a large amount of steamed milk, topped with a thin layer of foam. Creamier and
+                                    less intense than a cappuccino. Can be customized with flavored syrups like vanilla,
+                                    caramel, or hazelnut. Often served in a larger cup.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_coffee">Coffee</span>
+                                    <span class="tag" data-translate="tag_creamy">Creamy</span>
+                                    <span class="tag" data-translate="tag_mild">Mild</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mocha -->
+                    <div class="menu-item" data-item="mocha">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_mocha">Mocha</h3>
+                            <p class="item-desc" data-translate="item_mocha_desc">Chocolate-flavored coffee drink</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="95">95</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-mocha">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Mocha" data-translate-alt="alt_mocha">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_mocha_title">Mocha</h4>
+                                <p data-translate="details_mocha_desc">A delicious combination of espresso, steamed
+                                    milk, and chocolate (usually in the form of cocoa powder or chocolate syrup). Topped
+                                    with whipped cream and sometimes chocolate shavings. The perfect drink for chocolate
+                                    lovers who also enjoy coffee. Can be served hot or iced.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_coffee">Coffee</span>
+                                    <span class="tag" data-translate="tag_chocolate">Chocolate</span>
+                                    <span class="tag" data-translate="tag_sweet">Sweet</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tea Selection -->
+                    <div class="menu-item" data-item="tea_selection">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_tea_selection">Tea Selection</h3>
+                            <p class="item-desc" data-translate="item_tea_selection_desc">Black, green, herbal, and
+                                Ethiopian spiced tea</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="40">40</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-tea_selection">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Tea Selection" data-translate-alt="alt_tea_selection">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_tea_selection_title">Tea Selection</h4>
+                                <p data-translate="details_tea_selection_desc">A variety of tea options including
+                                    traditional Ethiopian spiced tea (with cinnamon, cloves, and cardamom), classic
+                                    black tea, green tea, and herbal infusions like chamomile, mint, or ginger. Served
+                                    with honey or sugar on the side. Perfect for non-coffee drinkers or as a relaxing
+                                    beverage.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_tea">Tea</span>
+                                    <span class="tag" data-translate="tag_variety">Variety</span>
+                                    <span class="tag" data-translate="tag_relaxing">Relaxing</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fresh Juices -->
+                    <div class="menu-item" data-item="fresh_juices">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_fresh_juices">Fresh Juices</h3>
+                            <p class="item-desc" data-translate="item_fresh_juices_desc">Orange, mango, avocado, mixed
+                                fruit juices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="75">75</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-fresh_juices">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Fresh Juices" data-translate-alt="alt_fresh_juices">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_fresh_juices_title">Fresh Juices</h4>
+                                <p data-translate="details_fresh_juices_desc">Freshly squeezed juices made from local
+                                    fruits. Options include orange juice, mango juice, avocado smoothie, and mixed fruit
+                                    blends. No added sugar or preservatives - just pure fruit goodness. Rich in vitamins
+                                    and perfect for refreshment or as a healthy accompaniment to meals.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_juice">Juice</span>
+                                    <span class="tag" data-translate="tag_fresh">Fresh</span>
+                                    <span class="tag" data-translate="tag_healthy">Healthy</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Drinks -->
+                    <div class="menu-item" data-item="soft_drinks">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_soft_drinks">Soft Drinks</h3>
+                            <p class="item-desc" data-translate="item_soft_drinks_desc">Coca-Cola, Sprite, Fanta,
+                                Mirinda, water</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="30">30</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-soft_drinks">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Soft Drinks" data-translate-alt="alt_soft_drinks">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_soft_drinks_title">Soft Drinks & Water</h4>
+                                <p data-translate="details_soft_drinks_desc">A selection of popular soft drinks
+                                    including Coca-Cola, Sprite, Fanta, and Mirinda. Also available: bottled water
+                                    (still or sparkling) and local Ethiopian soft drinks. Served chilled. Perfect for
+                                    those who prefer non-alcoholic, non-caffeinated beverages with their meals.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_drinks">Drinks</span>
+                                    <span class="tag" data-translate="tag_cold">Cold</span>
+                                    <span class="tag" data-translate="tag_popular">Popular</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tibs & Grills Category (EXPANDED) -->
+                <div class="menu-category" id="category-grills">
+                    <!-- Lamb Tibs -->
+                    <div class="menu-item" data-item="lamb_tibs">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_lamb_tibs">Lamb Tibs</h3>
+                            <p class="item-desc" data-translate="item_lamb_tibs_desc">Sautéed lamb with onions, peppers,
+                                and spices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="380">380</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-lamb_tibs">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Lamb Tibs" data-translate-alt="alt_lamb_tibs">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_lamb_tibs_title">Lamb Tibs</h4>
+                                <p data-translate="details_lamb_tibs_desc">Tender pieces of lamb sautéed with onions,
+                                    green peppers, rosemary, and traditional Ethiopian spices. Lamb tibs have a richer,
+                                    gamier flavor than beef tibs, making them a favorite for special occasions. Served
+                                    sizzling hot on a clay plate with injera on the side.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_lamb">Lamb</span>
+                                    <span class="tag" data-translate="tag_premium">Premium</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chicken Tibs -->
+                    <div class="menu-item" data-item="chicken_tibs">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_chicken_tibs">Chicken Tibs</h3>
+                            <p class="item-desc" data-translate="item_chicken_tibs_desc">Sautéed chicken with vegetables
+                                and spices</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="290">290</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-chicken_tibs">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Chicken Tibs" data-translate-alt="alt_chicken_tibs">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_chicken_tibs_title">Chicken Tibs</h4>
+                                <p data-translate="details_chicken_tibs_desc">Boneless chicken pieces sautéed with
+                                    onions, tomatoes, green peppers, and traditional spices. Lighter than red meat tibs
+                                    but equally flavorful. Can be prepared mild or spicy according to preference. A
+                                    popular choice for those who prefer poultry over red meat.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_chicken">Chicken</span>
+                                    <span class="tag" data-translate="tag_lighter">Lighter Option</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mixed Grill Platter -->
+                    <div class="menu-item" data-item="mixed_grill">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_mixed_grill">Mixed Grill Platter</h3>
+                            <p class="item-desc" data-translate="item_mixed_grill_desc">Assortment of grilled meats for
+                                sharing</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="650">650</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-mixed_grill">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Mixed Grill Platter" data-translate-alt="alt_mixed_grill">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_mixed_grill_title">Mixed Grill Platter</h4>
+                                <p data-translate="details_mixed_grill_desc">A generous platter for sharing featuring an
+                                    assortment of grilled meats: beef tibs, lamb chops, chicken skewers, and sausages.
+                                    Served with grilled vegetables, salad, and your choice of injera, rice, or bread.
+                                    Perfect for groups or families wanting to try different grilled options.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_share">Share Plate</span>
+                                    <span class="tag" data-translate="tag_grilled">Grilled</span>
+                                    <span class="tag" data-translate="tag_variety">Variety</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grilled Beef Steak -->
+                    <div class="menu-item" data-item="beef_steak">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_beef_steak">Grilled Beef Steak</h3>
+                            <p class="item-desc" data-translate="item_beef_steak_desc">Tender beef steak with pepper
+                                sauce</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="420">420</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-beef_steak">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Grilled Beef Steak" data-translate-alt="alt_beef_steak">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_beef_steak_title">Grilled Beef Steak</h4>
+                                <p data-translate="details_beef_steak_desc">A quality cut of beef steak (sirloin or
+                                    ribeye) grilled to your preferred doneness. Served with a rich pepper sauce, grilled
+                                    vegetables, and your choice of sides: mashed potatoes, fries, rice, or salad. A more
+                                    Western-style option for tourists or those wanting familiar grilled dishes.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_steak">Steak</span>
+                                    <span class="tag" data-translate="tag_grilled">Grilled</span>
+                                    <span class="tag" data-translate="tag_premium">Premium</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grilled Lamb Chops -->
+                    <div class="menu-item" data-item="lamb_chops">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_lamb_chops">Grilled Lamb Chops</h3>
+                            <p class="item-desc" data-translate="item_lamb_chops_desc">Tender lamb chops with mint sauce
+                            </p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="450">450</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-lamb_chops">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Grilled Lamb Chops" data-translate-alt="alt_lamb_chops">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_lamb_chops_title">Grilled Lamb Chops</h4>
+                                <p data-translate="details_lamb_chops_desc">Succulent lamb chops marinated with garlic,
+                                    rosemary, and traditional spices, then grilled to perfection. Served with mint
+                                    sauce, roasted potatoes, and seasonal vegetables. The chops are trimmed and
+                                    presented elegantly, making this dish suitable for special occasions or when you
+                                    want to indulge.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_lamb">Lamb</span>
+                                    <span class="tag" data-translate="tag_grilled">Grilled</span>
+                                    <span class="tag" data-translate="tag_special">Special Occasion</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Spicy Beef Ribs -->
+                    <div class="menu-item" data-item="beef_ribs">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_beef_ribs">Spicy Beef Ribs</h3>
+                            <p class="item-desc" data-translate="item_beef_ribs_desc">Slow-cooked beef ribs in spicy
+                                sauce</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="390">390</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-beef_ribs">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Spicy Beef Ribs" data-translate-alt="alt_beef_ribs">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_beef_ribs_title">Spicy Beef Ribs</h4>
+                                <p data-translate="details_beef_ribs_desc">Beef ribs slow-cooked in a rich, spicy sauce
+                                    made from berbere, tomatoes, and traditional spices until the meat is
+                                    falling-off-the-bone tender. The sauce caramelizes during cooking, creating a
+                                    sticky, flavorful coating. Served with injera or bread for dipping and a side salad
+                                    to balance the richness.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_ribs">Ribs</span>
+                                    <span class="tag" data-translate="tag_slow_cooked">Slow Cooked</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grilled Chicken Skewers -->
+                    <div class="menu-item" data-item="chicken_skewers">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_chicken_skewers">Grilled Chicken Skewers</h3>
+                            <p class="item-desc" data-translate="item_chicken_skewers_desc">Marinated chicken on skewers
+                                with vegetables</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="270">270</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-chicken_skewers">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Grilled Chicken Skewers" data-translate-alt="alt_chicken_skewers">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_chicken_skewers_title">Grilled Chicken Skewers</h4>
+                                <p data-translate="details_chicken_skewers_desc">Chunks of chicken breast marinated in
+                                    lemon, garlic, and herbs, then threaded onto skewers alternating with onions, bell
+                                    peppers, and tomatoes. Grilled over charcoal for a smoky flavor. Served with rice or
+                                    bread and a yogurt or spicy dipping sauce. A lighter grilled option that's still
+                                    full of flavor.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_chicken">Chicken</span>
+                                    <span class="tag" data-translate="tag_skewers">Skewers</span>
+                                    <span class="tag" data-translate="tag_light">Light</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vegetarian Category (EXPANDED) -->
+                <div class="menu-category" id="category-vegetarian">
+                    <!-- Misir Wat -->
+                    <div class="menu-item" data-item="misir_wat">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_misir_wat">Misir Wat</h3>
+                            <p class="item-desc" data-translate="item_misir_wat_desc">Spicy red lentil stew cooked with
+                                berbere</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="160">160</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-misir_wat">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Misir Wat" data-translate-alt="alt_misir_wat">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_misir_wat_title">Misir Wat - Spicy Lentil Stew</h4>
+                                <p data-translate="details_misir_wat_desc">A flavorful stew made from red lentils cooked
+                                    with berbere spice, onions, garlic, and ginger until thick and creamy. The lentils
+                                    break down during cooking, creating a rich texture. One of the most popular
+                                    vegetarian dishes in Ethiopia, often served during fasting periods. Pairs perfectly
+                                    with injera.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_spicy">Spicy</span>
+                                    <span class="tag" data-translate="tag_lentils">Lentils</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kik Alicha -->
+                    <div class="menu-item" data-item="kik_alicha">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_kik_alicha">Kik Alicha</h3>
+                            <p class="item-desc" data-translate="item_kik_alicha_desc">Mild yellow split pea stew with
+                                turmeric</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="150">150</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-kik_alicha">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Kik Alicha" data-translate-alt="alt_kik_alicha">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_kik_alicha_title">Kik Alicha - Yellow Split Pea Stew</h4>
+                                <p data-translate="details_kik_alicha_desc">A mild, turmeric-based stew made from yellow
+                                    split peas, onions, and garlic. Unlike berbere-based dishes, Kik Alicha is not spicy
+                                    but still full of flavor from the aromatic turmeric and slow cooking process. The
+                                    split peas become creamy and tender, creating a comforting dish that's easy to
+                                    digest.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_mild">Mild</span>
+                                    <span class="tag" data-translate="tag_turmeric">Turmeric</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gomen Wat -->
+                    <div class="menu-item" data-item="gomen_wat">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_gomen_wat">Gomen Wat</h3>
+                            <p class="item-desc" data-translate="item_gomen_wat_desc">Collard greens cooked with spices
+                                and onions</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="140">140</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-gomen_wat">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Gomen Wat" data-translate-alt="alt_gomen_wat">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_gomen_wat_title">Gomen Wat - Spiced Collard Greens</h4>
+                                <p data-translate="details_gomen_wat_desc">Collard greens (or kale) slowly cooked with
+                                    onions, garlic, ginger, and mild spices until tender and flavorful. The long cooking
+                                    process removes any bitterness from the greens while allowing them to absorb the
+                                    aromatic spices. A healthy side dish that's rich in vitamins and fiber.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_greens">Greens</span>
+                                    <span class="tag" data-translate="tag_healthy">Healthy</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Atkilt Wat -->
+                    <div class="menu-item" data-item="atkilt_wat">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_atkilt_wat">Atkilt Wat</h3>
+                            <p class="item-desc" data-translate="item_atkilt_wat_desc">Cabbage, carrot, and potato stew
+                            </p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="130">130</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-atkilt_wat">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Atkilt Wat" data-translate-alt="alt_atkilt_wat">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_atkilt_wat_title">Atkilt Wat - Vegetable Stew</h4>
+                                <p data-translate="details_atkilt_wat_desc">A simple yet delicious stew of cabbage,
+                                    carrots, and potatoes cooked with onions, garlic, and mild spices. The vegetables
+                                    retain some texture while becoming tender and infused with flavor. Often served as
+                                    part of a vegetarian platter or as a side dish with meat entrees.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_veggies">Vegetables</span>
+                                    <span class="tag" data-translate="tag_mild">Mild</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fasolia -->
+                    <div class="menu-item" data-item="fasolia">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_fasolia">Fasolia</h3>
+                            <p class="item-desc" data-translate="item_fasolia_desc">Green beans and carrots in tomato
+                                sauce</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="135">135</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-fasolia">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Fasolia" data-translate-alt="alt_fasolia">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_fasolia_title">Fasolia - Green Bean Stew</h4>
+                                <p data-translate="details_fasolia_desc">Fresh green beans and carrots cooked in a light
+                                    tomato sauce with onions and mild spices. The beans retain a slight crunch while the
+                                    carrots become sweet and tender. A lighter vegetarian option that's not too heavy,
+                                    perfect as a side dish or as part of a larger vegetarian meal.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_light">Light</span>
+                                    <span class="tag" data-translate="tag_veggies">Vegetables</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timatim Fitfit -->
+                    <div class="menu-item" data-item="timatim_fitfit">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_timatim_fitfit">Timatim Fitfit</h3>
+                            <p class="item-desc" data-translate="item_timatim_fitfit_desc">Tomato salad with torn injera
+                                pieces</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="120">120</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-timatim_fitfit">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Timatim Fitfit" data-translate-alt="alt_timatim_fitfit">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_timatim_fitfit_title">Timatim Fitfit - Tomato Salad</h4>
+                                <p data-translate="details_timatim_fitfit_desc">A refreshing salad-like dish made with
+                                    diced tomatoes, onions, green peppers, and torn pieces of injera mixed with a light
+                                    vinaigrette of lemon juice, olive oil, and spices. The injera soaks up the tomato
+                                    juices, creating a flavorful combination. Served cold or at room temperature,
+                                    perfect for hot days.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_salad">Salad</span>
+                                    <span class="tag" data-translate="tag_refreshing">Refreshing</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vegetable Curry -->
+                    <div class="menu-item" data-item="veg_curry">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_veg_curry">Vegetable Curry</h3>
+                            <p class="item-desc" data-translate="item_veg_curry_desc">Mixed vegetables in coconut curry
+                                sauce</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="170">170</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-veg_curry">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Vegetable Curry" data-translate-alt="alt_veg_curry">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_veg_curry_title">Vegetable Curry</h4>
+                                <p data-translate="details_veg_curry_desc">A rich and creamy curry made with seasonal
+                                    vegetables like potatoes, cauliflower, peas, and carrots in a coconut milk-based
+                                    sauce with curry spices. Mildly spiced to appeal to a wide range of palates. Served
+                                    with rice or bread. An international vegetarian option for those wanting something
+                                    different from traditional Ethiopian dishes.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_curry">Curry</span>
+                                    <span class="tag" data-translate="tag_international">International</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vegetarian Burger -->
+                    <div class="menu-item" data-item="veg_burger">
+                        <div class="item-info">
+                            <h3 class="item-name" data-translate="item_veg_burger">Vegetarian Burger</h3>
+                            <p class="item-desc" data-translate="item_veg_burger_desc">Bean or vegetable patty with
+                                fries</p>
+                        </div>
+                        <div class="item-price">
+                            <span class="price" data-price="190">190</span> <span class="currency-symbol">ETB</span>
+                        </div>
+                        <button class="item-toggle">
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+
+                    <div class="item-details" id="details-veg_burger">
+                        <div class="item-details-content">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Vegetarian Burger" data-translate-alt="alt_veg_burger">
+                                <div class="image-source-note" data-translate="img_source">Sample image - to be replaced
+                                </div>
+                            </div>
+                            <div class="item-full-desc">
+                                <h4 data-translate="details_veg_burger_title">Vegetarian Burger</h4>
+                                <p data-translate="details_veg_burger_desc">A homemade vegetarian patty made from beans,
+                                    lentils, or vegetables, served on a whole wheat bun with lettuce, tomato, onion, and
+                                    your choice of sauces (mayo, ketchup, or special sauce). Comes with a side of crispy
+                                    fries or salad. A familiar option for tourists or those wanting a non-traditional
+                                    vegetarian meal.</p>
+                                <div class="item-tags">
+                                    <span class="tag" data-translate="tag_vegetarian">Vegetarian</span>
+                                    <span class="tag" data-translate="tag_burger">Burger</span>
+                                    <span class="tag" data-translate="tag_international">International</span>
+                                    <button class="order-btn" onclick="orderBounce(this)">
+                                        🛒 Order
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Times Section -->
+    <section class="section times-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="times_title">Popular Times</h2>
+                <p class="section-subtitle" data-translate="times_subtitle">When guests typically visit (Sunday example)
+                </p>
+            </div>
+
+            <div class="times-visualization">
+                <div class="times-header">
+                    <div class="times-day" data-translate="sunday">Sunday</div>
+                    <div class="times-hours">6:00 AM - 9:00 PM</div>
+                </div>
+
+                <div class="times-bar">
+                    <div class="time-segment" style="width: 15%; opacity: 0.3;">
+                        <span class="time-label">6-9 AM</span>
+                    </div>
+                    <div class="time-segment" style="width: 20%; opacity: 0.5;">
+                        <span class="time-label">9-12 PM</span>
+                    </div>
+                    <div class="time-segment" style="width: 30%; opacity: 0.8;">
+                        <span class="time-label">12-3 PM</span>
+                        <span class="peak-badge" data-translate="peak_lunch">Lunch Peak</span>
+                    </div>
+                    <div class="time-segment" style="width: 15%; opacity: 0.6;">
+                        <span class="time-label">3-6 PM</span>
+                    </div>
+                    <div class="time-segment" style="width: 20%; opacity: 0.9;">
+                        <span class="time-label">6-9 PM</span>
+                        <span class="peak-badge" data-translate="peak_dinner">Dinner Peak</span>
+                    </div>
+                </div>
+
+                <div class="times-legend">
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: rgba(139, 195, 74, 0.3);"></span>
+                        <span data-translate="legend_quiet">Quiet</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: rgba(139, 195, 74, 0.6);"></span>
+                        <span data-translate="legend_busy">Busy</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color" style="background-color: rgba(139, 195, 74, 0.9);"></span>
+                        <span data-translate="legend_peak">Peak</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="reviews_title">Customer Reviews</h2>
+                <div class="overall-rating">
+                    <div class="rating-large">
+                        <span class="rating-value-large">3.9</span>
+                        <div class="stars-large">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="rating-count" data-translate="reviews_count">Based on 26 reviews</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">T</div>
+                            <div class="reviewer-info">
+                                <h4>Thomas K.</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-date">2 weeks ago</span>
+                    </div>
+                    <div class="review-content">
+                        <h4 data-translate="review_title1">Authentic Ethiopian experience</h4>
+                        <p data-translate="review_text1">The food here is incredible! I had the Doro Wat and it was
+                            perfectly spiced. The coffee ceremony was a highlight of our visit to Ziway.</p>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">M</div>
+                            <div class="reviewer-info">
+                                <h4>Marta S.</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-date">1 month ago</span>
+                    </div>
+                    <div class="review-content">
+                        <h4 data-translate="review_title2">Great fish dishes</h4>
+                        <p data-translate="review_text2">The fish from Lake Ziway is fresh and delicious. The Fish
+                            Gulash is a must-try. Service was friendly but a bit slow during peak hours.</p>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer">
+                            <div class="reviewer-avatar">A</div>
+                            <div class="reviewer-info">
+                                <h4>Abebe T.</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-date">2 months ago</span>
+                    </div>
+                    <div class="review-content">
+                        <h4 data-translate="review_title3">Good coffee, comfortable place</h4>
+                        <p data-translate="review_text3">I come here often for coffee meetings. The traditional coffee
+                            is excellent and the atmosphere is relaxed. Perfect for both business and casual visits.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="section order-section" id="order">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="order_title">Place Your Order</h2>
+                <p class="section-subtitle" data-translate="order_subtitle">Delicious food delivered to you</p>
+            </div>
+            <div class="order-container">
+                <form id="orderForm" class="order-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="orderName" data-translate="label_name">Name</label>
+                            <input type="text" id="orderName" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="orderPhone" data-translate="label_phone">Phone</label>
+                            <input type="tel" id="orderPhone" required placeholder="Enter your phone number">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="foodSelect" data-translate="label_food">Select Food</label>
+                            <select id="foodSelect" required>
+                                <option value="" disabled selected data-translate="select_food_placeholder">Choose a
+                                    dish...</option>
+                                <!-- Options will be populated by JS -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mealType" data-translate="label_meal_type">Meal Type</label>
+                            <select id="mealType" required>
+                                <option value="lunch" data-translate="option_lunch">Lunch</option>
+                                <option value="dinner" data-translate="option_dinner">Dinner</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="orderLocation" data-translate="label_location">Location</label>
+                        <textarea id="orderLocation" required rows="3"
+                            placeholder="Enter your delivery location"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <div class="payment-info">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span data-translate="payment_info_text">Payment on delivery</span>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary btn-large" data-translate="btn_place_order">Place
+                            Order</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="contact_title">Find Us</h2>
+                <p class="section-subtitle" data-translate="contact_subtitle">Visit us in Ziway, Ethiopia</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-translate="contact_address_title">Address</h3>
+                            <p data-translate="contact_address">Yeroke Cafe and Restaurant<br>Ziway, Ethiopia<br>Near
+                                Lake Ziway</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-translate="contact_hours_title">Opening Hours</h3>
+                            <p data-translate="contact_hours">Open daily<br>Closes at 11:30 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-translate="contact_phone_title">Phone</h3>
+                            <p>+251 92 XXX XXXX</p>
+                            <small data-translate="contact_phone_note">(Placeholder - to be updated)</small>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-concierge-bell"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-translate="contact_services_title">Services</h3>
+                            <p data-translate="contact_services">Dine-in · Drive-through · Delivery</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3 data-translate="contact_menu_qr">Menu QR Code</h3>
+                            <div class="qr-code-container" style="margin-top: 10px;">
+                                <img src="menu_qr.png" alt="Scan for Menu" class="menu-qr-image"
+                                    style="width: 120px; height: 120px; border-radius: 8px; border: 2px solid var(--color-olive);">
+                            </div>
+                            <small data-translate="contact_scan_note"
+                                style="display: block; margin-top: 5px; color: var(--color-text-light);">Scan to view
+                                menu on phone</small>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/place/Yeroke+cafe+and+restaurant/data=!4m2!3m1!1s0x0:0x221ce36602cbe355?sa=X&ved=1t:2428&ictx=111"
+                        target="_blank" class="btn btn-primary btn-large" data-translate="btn_get_directions">
+                        <i class="fas fa-directions"></i> Get Directions
+                    </a>
+                </div>
+
+                <div class="map-container">
+                    <div class="map-wrapper">
+                        <!-- Google Maps iframe with marked location -->
+                        <iframe
+                            src="https://maps.google.com/maps?q=Yeroke+cafe+and+restaurant&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Yeroke Cafe and Restaurant location on Google Maps">
+                        </iframe>
+                        <div class="map-pin">
+                            <i class="fas fa-map-pin"></i>
+                            <div class="pin-label" data-translate="you_are_here">You are here</div>
+                        </div>
+                    </div>
+                    <p class="map-note" data-translate="map_note">The red pin marks our location. Click "Get Directions"
+                        for navigation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2 class="footer-logo">Yeroke</h2>
+                    <p class="footer-subtitle" data-translate="footer_subtitle">Cafe & Restaurant · Ziway, Ethiopia</p>
+                    <p class="footer-tagline" data-translate="footer_tagline">Authentic Taste · Local Warmth · Shared
+                        Moments</p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 data-translate="footer_hours">Opening Hours</h4>
+                        <p data-translate="footer_hours_text">Open daily<br>Closes at 11:30 PM</p>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 data-translate="footer_services">Services</h4>
+                        <ul>
+                            <li data-translate="service_dinein">Dine-in</li>
+                            <li data-translate="service_drivethru">Drive-through</li>
+                            <li data-translate="service_delivery">Delivery</li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4 data-translate="footer_contact">Contact</h4>
+                        <p data-translate="footer_location">Ziway, Ethiopia</p>
+                        <p>+251 92 XXX XXXX</p>
+                    </div>
+                </div>
+
+                <div class="footer-social">
+                    <h4 data-translate="footer_follow">Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                        <a href="#" aria-label="Google"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">© 2025 Yeroke Cafe and Restaurant. <span data-translate="footer_rights">All rights
+                        reserved.</span></p>
+                <p class="footer-credits" data-translate="footer_credits">Designed for exceptional Ethiopian dining
+                    experiences.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
